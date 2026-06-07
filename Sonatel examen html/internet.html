@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internet - SONATEL Sénégal</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* ================= POPUP ================= */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 20px;
+    width: 320px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.popup-content input,
+.popup-content select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+.popup-content button {
+    padding: 10px;
+    width: 100%;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.close-btn {
+    background: red;
+    margin-top: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+
+    <div class="logo">
+        <img src="téléchargement (10).png" width="100">
+        <h1>SONATEL SENEGAL</h1>
+        <p>Internet Haut Débit</p>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="internet.html">Internet</a>
+        <a href="mobilemoney.html">Mobile Money</a>
+
+
+    </nav>
+
+</header>
+
+<!-- ================= OFFRES ================= -->
+<section class="services">
+
+    <div class="section-header">
+        <h2>Nos Offres Internet</h2>
+        <p>Choisissez votre forfait</p>
+    </div>
+
+    <div class="services-grid">
+
+        <!-- STARTER -->
+        <div class="service-card">
+            <h3>Starter</h3>
+            <p>10 Mbps</p>
+            <h2>5000 FCFA</h2>
+            <button onclick="openForm('Starter','10 Mbps','5000 FCFA')">Souscrire</button>
+        </div>
+
+        <!-- STANDARD -->
+        <div class="service-card">
+            <h3>Standard</h3>
+            <p>50 Mbps</p>
+            <h2>10000 FCFA</h2>
+            <button onclick="openForm('Standard','50 Mbps','10000 FCFA')">Souscrire</button>
+        </div>
+
+        <!-- PREMIUM -->
+        <div class="service-card">
+            <h3>Premium</h3>
+            <p>100 Mbps</p>
+            <h2>15000 FCFA</h2>
+            <button onclick="openForm('Premium','100 Mbps','15000 FCFA')">Souscrire</button>
+        </div>
+
+        <!-- BUSINESS -->
+        <div class="service-card">
+            <h3>Business</h3>
+            <p>200 Mbps</p>
+            <h2>30000 FCFA</h2>
+            <button onclick="openForm('Business','200 Mbps','30000 FCFA')">Souscrire</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= POPUP FORM ================= -->
+<div id="popup" class="popup">
+
+    <div class="popup-content">
+
+        <h2 id="title"></h2>
+        <p id="info"></p>
+        <h3 id="price"></h3>
+
+        <input type="text" placeholder="Numéro téléphone">
+        <input type="text" placeholder="Nom complet">
+
+        <select>
+            <option>Choisir paiement</option>
+            <option>Orange Money</option>
+            <option>Wave</option>
+            <option>Carte bancaire</option>
+        </select>
+
+        <button>Valider paiement</button>
+
+        <button class="close-btn" onclick="closeForm()">Annuler</button>
+
+    </div>
+
+</div>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+function openForm(name, speed, price) {
+    document.getElementById("popup").style.display = "flex";
+    document.getElementById("title").innerText = name;
+    document.getElementById("info").innerText = speed;
+    document.getElementById("price").innerText = price;
+}
+
+function closeForm() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Money - SONATEL Sénégal</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* ===== PAGE MOBILE MONEY ===== */
+
+.mm-container{
+    padding:40px;
+    text-align:center;
+}
+
+.mm-card{
+    background:#fff;
+    padding:20px;
+    margin:auto;
+    width:380px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.mm-card input,
+.mm-card select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ddd;
+    border-radius:6px;
+}
+
+.mm-card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:orange;
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.mm-card button:hover{
+    background:#e69500;
+}
+
+.transfer-box{
+    background:#f7f7f7;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+
+    <div class="logo">
+        <img src="téléchargement (10).png" width="100">
+        <h1>SONATEL SENEGAL</h1>
+        <p>Mobile Money sécurisé</p>
+    </div>
+
+    <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="mobilemoney.html">Mobile Money</a>
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero"
+style="background-image:url('https://orange.sn/sites/default/files/2023-08/Slider-880x400.png');
+background-size:cover;
+background-position:center;
+height:300px;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;">
+
+    <h1 style="font-size:40px;">💳 Mobile Money SONATEL</h1>
+
+</section>
+
+<!-- ================= FORMULAIRE ================= -->
+<section class="mm-container">
+
+    <div class="mm-card">
+
+        <h2>Transfert d'argent</h2>
+        <p>Envoyez de l’argent rapidement et en sécurité</p>
+
+        <form>
+
+            <div class="transfer-box">
+                <input type="text" placeholder="Numéro expéditeur" required>
+                <input type="text" placeholder="Numéro destinataire" required>
+            </div>
+
+            <input type="number" placeholder="Montant (FCFA)" required>
+
+            <select required>
+                <option value="">Mode de paiement</option>
+                <option>Orange Money</option>
+                <option>Wave</option>
+                <option>Free Money</option>
+                <option>Carte bancaire</option>
+            </select>
+
+            <input type="password" placeholder="Code de confirmation" required>
+
+            <button type="submit">Envoyer l'argent</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>

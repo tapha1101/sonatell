@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Offres - SONATEL Sénégal</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+
+        <img src="téléchargement (10).png" width="100">
+
+        <h1>SONATEL SENEGAL</h1>
+
+        <p>Nos Offres Exclusives</p>
+
+    </div>
+
+    <nav class="nav">
+
+        <a href="index.html">Accueil</a>
+        <a href="internet.html">Internet</a>
+        <a href="offres.html">Offres</a>
+        <a href="boutique.html">Boutique</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero"
+style="background-image:url('https://www.orangebusiness.sn/sites/default/files/2024-07/580x435_0.jpg');
+background-size:cover;
+background-position:center;
+height:500px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;">
+
+    <div class="hero-content">
+
+        <h1 style="font-size:60px;">
+            Les Meilleures Offres SONATEL
+        </h1>
+
+        <p style="font-size:22px;">
+            Profitez de promotions exceptionnelles sur internet et mobile
+        </p>
+
+        <button style="
+        padding:15px 40px;
+        background:orange;
+        border:none;
+        color:white;
+        font-size:18px;
+        border-radius:10px;
+        cursor:pointer;">
+        Voir les offres
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= OFFRES ================= -->
+
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* ================= SECTION ================= */
+
+.services{
+    padding:60px 8%;
+}
+
+.section-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-header h2{
+    font-size:40px;
+    color:#111;
+}
+
+.section-header p{
+    color:#666;
+    margin-top:10px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+}
+
+.service-card h3{
+    margin-bottom:15px;
+    color:hsl(29, 100%, 50%);
+}
+
+.service-card p{
+    margin-bottom:20px;
+    color:#555;
+}
+
+.service-card h2{
+    margin-bottom:20px;
+    color:#111;
+}
+
+.service-card button{
+    padding:12px 25px;
+    border:none;
+    background:#0077ff;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.service-card button:hover{
+    background:#005fd1;
+}
+
+/* ================= POPUP ================= */
+
+.popup{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+}
+
+.popup-content{
+    background:white;
+    width:90%;
+    max-width:400px;
+    padding:30px;
+    border-radius:15px;
+    position:relative;
+    animation:popup 0.3s ease;
+}
+
+@keyframes popup{
+    from{
+        transform:scale(0.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.close-btn{
+    position:absolute;
+    top:10px;
+    right:15px;
+    font-size:25px;
+    cursor:pointer;
+    color:#777;
+}
+
+.popup-content h2{
+    margin-bottom:20px;
+    color:#0077ff;
+    text-align:center;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+.form-group input,
+.form-group select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.submit-btn{
+    width:100%;
+    padding:12px;
+    background:#0077ff;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.submit-btn:hover{
+    background:#005fd1;
+}
+
+.success-message{
+    display:none;
+    margin-top:15px;
+    text-align:center;
+    color:green;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= OFFRES ================= -->
+
+<section class="services">
+
+    <div class="section-header">
+
+        <h2>Nos Packs</h2>
+
+        <p>Des solutions adaptées à tous les besoins</p>
+
+    </div>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <h3>Pack Starter</h3>
+
+            <p>10 Mbps + appels illimités</p>
+
+            <h2>10 000 FCFA</h2>
+
+            <button onclick="openForm('Pack Starter')">Souscrire</button>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>Pack Standard</h3>
+
+            <p>50 Mbps + TV HD</p>
+
+            <h2>25 000 FCFA</h2>
+
+            <button onclick="openForm('Pack Standard')">Souscrire</button>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>Pack Premium</h3>
+
+            <p>100 Mbps + 5G</p>
+
+            <h2>45 000 FCFA</h2>
+
+            <button onclick="openForm('Pack Premium')">Souscrire</button>
+
+        </div>
+
+        <div class="service-card">
+
+            <h3>Pack Business</h3>
+
+            <p>200 Mbps dédié entreprises</p>
+
+            <h2>95 000 FCFA</h2>
+
+            <button onclick="openForm('Pack Business')">Souscrire</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= POPUP FORM ================= -->
+
+<div class="popup" id="popup">
+
+    <div class="popup-content">
+
+        <span class="close-btn" onclick="closeForm()">&times;</span>
+
+        <h2>Formulaire de Souscription</h2>
+
+        <form id="subscriptionForm">
+
+            <div class="form-group">
+                <input type="text" placeholder="Votre nom" required>
+            </div>
+
+            <div class="form-group">
+                <input type="tel" placeholder="Téléphone" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" placeholder="Adresse email" required>
+            </div>
+
+            <div class="form-group">
+                <select id="selectedPack">
+                    <option>Choisir un pack</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Envoyer
+            </button>
+
+            <div class="success-message" id="successMessage">
+                ✅ Votre demande a été envoyée !
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+const popup = document.getElementById("popup");
+const selectedPack = document.getElementById("selectedPack");
+const form = document.getElementById("subscriptionForm");
+const successMessage = document.getElementById("successMessage");
+
+function openForm(packName){
+
+    popup.style.display = "flex";
+
+    selectedPack.innerHTML = `
+        <option>${packName}</option>
+    `;
+}
+
+function closeForm(){
+    popup.style.display = "none";
+}
+
+window.onclick = function(e){
+
+    if(e.target == popup){
+        closeForm();
+    }
+}
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    successMessage.style.display = "block";
+
+    setTimeout(() => {
+
+        successMessage.style.display = "none";
+
+        popup.style.display = "none";
+
+        form.reset();
+
+    }, 2500);
+
+});
+
+</script>
+
+</body>
+</html>
+
+    </div>
+
+</section>
+
+<!-- ================= AVANTAGES ================= -->
+
+<section class="stats">
+
+    <div>⚡ Internet ultra rapide</div>
+
+    <div>📡 Réseau national</div>
+
+    <div>📞 Support 24/7</div>
+
+    <div>🔒 Sécurité avancée</div>
+
+</section>
+
+<!-- ================= PROMOTIONS ================= -->
+
+<section class="annonces">
+
+    <h2>Promotions du moment</h2>
+
+    <div class="annonce-grid">
+
+        <div class="annonce">🔥 -50% sur la fibre</div>
+
+        <div class="annonce">📱 Smartphone offert</div>
+
+        <div class="annonce">🚀 Installation gratuite</div>
+
+    </div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section class="faq">
+
+    <h2>Questions fréquentes</h2>
+
+    <details>
+
+        <summary>Comment souscrire ?</summary>
+
+        <p>Via agence SONATEL ou en ligne.</p>
+
+    </details>
+
+    <details>
+
+        <summary>Installation gratuite ?</summary>
+
+        <p>Oui selon l’offre choisie.</p>
+
+    </details>
+
+    <details>
+
+        <summary>Le support est-il disponible ?</summary>
+
+        <p>Oui 24h/24 et 7j/7.</p>
+
+    </details>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div>
+
+        <h3>SONATEL SENEGAL</h3>
+
+        <p>Leader du numérique</p>
+
+    </div>
+
+    <div>
+
+        <p>www.sonatel.sn</p>
+
+        <p>+221 33 839 21 00</p>
+
+    </div>
+
+    <div>
+
+        <p>© 2026 Tous droits réservés</p>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>
